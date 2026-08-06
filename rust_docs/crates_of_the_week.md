@@ -8,6 +8,9 @@ All Rust's crates of the weeks, from the [This Week in Rust](https://this-week-i
 
 ## 2026
 
+- ([663](https://this-week-in-rust.org/blog/2026/08/05/this-week-in-rust-663/)) [index-type](https://crates.io/crates/index_type), a crate for providing strongly typed indices for collections.
+- ([662](https://this-week-in-rust.org/blog/2026/07/29/this-week-in-rust-662/)) [cargo-efmt](https://codeberg.org/filmroellchen/cargo-efmt), a drop-in replacement for cargo fmt to support `.editorconfig`.
+- ([661](https://this-week-in-rust.org/blog/2026/07/22/this-week-in-rust-661/)) [xan](https://github.com/medialab/xan), a TUI toolkit to work with CSV files.
 - ([660](https://this-week-in-rust.org/blog/2026/07/15/this-week-in-rust-660/)) [dashu](https://crates.io/crates/dashu), a pure Rust set of libraries of arbitrary precision numbers.
 - ([659](https://this-week-in-rust.org/blog/2026/07/08/this-week-in-rust-659/)) [api-saltans](https://crates.io/crates/apis-saltans-core), a Zigbee implementation including a coordinator API.
 - ([658](https://this-week-in-rust.org/blog/2026/07/01/this-week-in-rust-658/)) [deconvolution](https://github.com/pbkx/deconvolution), an image deconvolution and restoration library.
