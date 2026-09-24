@@ -8,6 +8,13 @@ All Rust's crates of the weeks, from the [This Week in Rust](https://this-week-i
 
 ## 2026
 
+- ([670](https://this-week-in-rust.org/blog/2026/09/23/this-week-in-rust-670/)) [fastlogging-rs](https://github.com/brmmm3/fastlogging-rs), a fast logger which supports 8 different programming languages.
+- ([669](https://this-week-in-rust.org/blog/2026/09/16/this-week-in-rust-669/)) [zenjpeg](https://lib.rs/crates/zenjpeg), a pure Rust JPEG encoder and decoder.
+- ([668](https://this-week-in-rust.org/blog/2026/09/09/this-week-in-rust-668/)) [tokio_rcu](https://github.com/roeeshoshani/tokio_rcu), a user-space RCU implementation specifically built around the semantics of async rust and tokio.
+- ([667](https://this-week-in-rust.org/blog/2026/09/02/this-week-in-rust-667/)) [buf_read_splitter](https://crates.io/crates/buf_read_splitter), a crate to split (separate) a stream into sub-subtreams.
+- ([666](https://this-week-in-rust.org/blog/2026/08/26/this-week-in-rust-666/)) [swift-topomap](https://github.com/swiftlogicsystems/swifttopology), a microarchitectural observability tool.
+- ([665](https://this-week-in-rust.org/blog/2026/08/19/this-week-in-rust-665/)) [tokio_with_wasm](https://crates.io/crates/tokio_with_wasm), a crate that lets a single tokio codebase run both natively and in web browsers.
+- ([664](https://this-week-in-rust.org/blog/2026/08/12/this-week-in-rust-664/)) [literator](https://crates.io/crates/literator), a crate for efficiently displaying the items of an iterator without temporary allocations.
 - ([663](https://this-week-in-rust.org/blog/2026/08/05/this-week-in-rust-663/)) [index-type](https://crates.io/crates/index_type), a crate for providing strongly typed indices for collections.
 - ([662](https://this-week-in-rust.org/blog/2026/07/29/this-week-in-rust-662/)) [cargo-efmt](https://codeberg.org/filmroellchen/cargo-efmt), a drop-in replacement for cargo fmt to support `.editorconfig`.
 - ([661](https://this-week-in-rust.org/blog/2026/07/22/this-week-in-rust-661/)) [xan](https://github.com/medialab/xan), a TUI toolkit to work with CSV files.
