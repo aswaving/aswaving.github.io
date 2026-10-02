@@ -8,6 +8,7 @@ All Rust's crates of the weeks, from the [This Week in Rust](https://this-week-i
 
 ## 2026
 
+- ([671](https://this-week-in-rust.org/blog/2026/09/30/this-week-in-rust-671/)) [ying-profiler](https://github.com/velvia/ying-profiler), a native Rust sampling memory profiler.
 - ([670](https://this-week-in-rust.org/blog/2026/09/23/this-week-in-rust-670/)) [fastlogging-rs](https://github.com/brmmm3/fastlogging-rs), a fast logger which supports 8 different programming languages.
 - ([669](https://this-week-in-rust.org/blog/2026/09/16/this-week-in-rust-669/)) [zenjpeg](https://lib.rs/crates/zenjpeg), a pure Rust JPEG encoder and decoder.
 - ([668](https://this-week-in-rust.org/blog/2026/09/09/this-week-in-rust-668/)) [tokio_rcu](https://github.com/roeeshoshani/tokio_rcu), a user-space RCU implementation specifically built around the semantics of async rust and tokio.
