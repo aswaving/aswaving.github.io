@@ -8,6 +8,7 @@ All Rust's crates of the weeks, from the [This Week in Rust](https://this-week-i
 
 ## 2026
 
+- ([672](https://this-week-in-rust.org/blog/2026/10/07/this-week-in-rust-672/)) [karatepe](https://codeberg.org/miroo/karatepe), a statically typed localisation language and library.
 - ([671](https://this-week-in-rust.org/blog/2026/09/30/this-week-in-rust-671/)) [ying-profiler](https://github.com/velvia/ying-profiler), a native Rust sampling memory profiler.
 - ([670](https://this-week-in-rust.org/blog/2026/09/23/this-week-in-rust-670/)) [fastlogging-rs](https://github.com/brmmm3/fastlogging-rs), a fast logger which supports 8 different programming languages.
 - ([669](https://this-week-in-rust.org/blog/2026/09/16/this-week-in-rust-669/)) [zenjpeg](https://lib.rs/crates/zenjpeg), a pure Rust JPEG encoder and decoder.
