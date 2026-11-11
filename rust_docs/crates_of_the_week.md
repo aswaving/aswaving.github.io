@@ -8,6 +8,10 @@ All Rust's crates of the weeks, from the [This Week in Rust](https://this-week-i
 
 ## 2026
 
+- ([676](https://this-week-in-rust.org/blog/2026/11/04/this-week-in-rust-676/)) [tellus](https://crates.io/crates/tellus), a tokio-based actor framework that can be used without writing async code.
+- ([675](https://this-week-in-rust.org/blog/2026/10/28/this-week-in-rust-675/)) [offline-protocol](https://crates.io/crates/offline-protocol), a crate that supplies mesh-networking/peer discovery for a variety of networks, under AGPL/proprietary license.
+- ([674](https://this-week-in-rust.org/blog/2026/10/21/this-week-in-rust-674/)) [eilmeldung](https://crates.io/crates/eilmeldung), a TUI RSS reader.
+- ([673](https://this-week-in-rust.org/blog/2026/10/14/this-week-in-rust-673/)) [hotcode](https://github.com/alordash/hotcode), a crate for hot-reloading Rust functions at runtime.
 - ([672](https://this-week-in-rust.org/blog/2026/10/07/this-week-in-rust-672/)) [karatepe](https://codeberg.org/miroo/karatepe), a statically typed localisation language and library.
 - ([671](https://this-week-in-rust.org/blog/2026/09/30/this-week-in-rust-671/)) [ying-profiler](https://github.com/velvia/ying-profiler), a native Rust sampling memory profiler.
 - ([670](https://this-week-in-rust.org/blog/2026/09/23/this-week-in-rust-670/)) [fastlogging-rs](https://github.com/brmmm3/fastlogging-rs), a fast logger which supports 8 different programming languages.
