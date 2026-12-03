@@ -8,6 +8,10 @@ All Rust's crates of the weeks, from the [This Week in Rust](https://this-week-i
 
 ## 2026
 
+- ([680](https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680/)) [relativedelta](https://crates.io/crates/relativedelta),  a crate for date rules, compatible with [jiff](https://crates.io/crates/jiff) and [time](https://crates.io/crates/time).
+- ([679](https://this-week-in-rust.org/blog/2026/11/25/this-week-in-rust-679/)) [i_overlay](https://crates.io/crates/i_overlay), providing a set of geometrical operations on polygons and line segment chains running completely on integer math.
+- ([678](https://this-week-in-rust.org/blog/2026/11/18/this-week-in-rust-678/)) [xdgen](https://github.com/pop-os/xdgen), a crate for translation of AppStream metainfo files via fluent.
+- ([677](https://this-week-in-rust.org/blog/2026/11/11/this-week-in-rust-677/)) [iddqd](https://docs.rs/iddqd), a library of maps where keys are borrowed from values.
 - ([676](https://this-week-in-rust.org/blog/2026/11/04/this-week-in-rust-676/)) [tellus](https://crates.io/crates/tellus), a tokio-based actor framework that can be used without writing async code.
 - ([675](https://this-week-in-rust.org/blog/2026/10/28/this-week-in-rust-675/)) [offline-protocol](https://crates.io/crates/offline-protocol), a crate that supplies mesh-networking/peer discovery for a variety of networks, under AGPL/proprietary license.
 - ([674](https://this-week-in-rust.org/blog/2026/10/21/this-week-in-rust-674/)) [eilmeldung](https://crates.io/crates/eilmeldung), a TUI RSS reader.
